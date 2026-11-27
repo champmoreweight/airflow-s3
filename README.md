@@ -12,3 +12,4 @@ docker compose down
 ```bash
 docker compose down --volumes
 ```
+ДОДЕЛАТЬ
