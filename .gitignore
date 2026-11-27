@@ -1,0 +1,50 @@
+# Airflow
+logs/
+airflow-logs/
+*.log
+*.err
+*.out
+*.pid
+
+airflow.cfg
+unittests.cfg
+webserver_config.py
+standalone_admin_password.txt
+.airflow_db_initialised
+
+# Local Airflow SQLite DB
+airflow.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Airflow runtime artifacts
+airflow-webserver.pid
+airflow-scheduler.pid
+airflow-*.pid
+
+# Secrets and environment
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
